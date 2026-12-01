@@ -4,7 +4,7 @@
 
 - - - 
 
-This is a transaction fuzzer for the Ethereum Protocol, with per-transaction custom mutators, an user interface for seeing live data from the fuzzer and a terminal to ineract with it in real time. Huge thanks to [Marius van der Wijden](https://github.com/MariusVanDerWijden) for building [tx-fuzz](https://github.com/MariusVanDerWijden/tx-fuzz), which I used as reference in many parts of this project, as well as to the [alloy team](https://github.com/alloy-rs), as I leveraged heavily on them to build this.
+Transaction fuzzer for the Ethereum protocol with per-transaction custom mutators, a live terminal UI, and interactive runtime controls. Huge thanks to [Marius van der Wijden](https://github.com/MariusVanDerWijden) for building [tx-fuzz](https://github.com/MariusVanDerWijden/tx-fuzz), which I used as reference in many parts of this project, as well as to the [alloy team](https://github.com/alloy-rs), as I leveraged heavily on them to build this.
 
 ## Usage
 
@@ -14,13 +14,13 @@ It is as simple as doing
 ./rakoon
 ```
 
-and the user interface will pop-up. If there is no binary in the root of the project (it should be if I'm not stupid), then run
+to open the terminal UI. If the binary is not built yet, run:
 
 ```shell
 make build
 ```
 
-and it will be there.
+to compile it.
 
 ### Commands
 
@@ -57,6 +57,6 @@ Where `<runner>` can be one of `al`, `blob`, `eip1559`, `eip7702`, `legacy`, `ra
 #### Other Commands
 - `exit` - Exit the application
 
-## Hall of fame 🏅
+## Reported issues
 
-- Crash in anvil $\Rightarrow$ [link](https://github.com/foundry-rs/foundry/issues/10444)
+- Crash in Anvil: [foundry-rs/foundry#10444](https://github.com/foundry-rs/foundry/issues/10444)
